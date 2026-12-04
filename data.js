@@ -63,7 +63,7 @@ const SKILLS = [
   { group: "AI & Machine Learning", color: "#f0c040", items: ["OpenAI API", "Prompt Engineering", "Structured Output Extraction", "LLM App Design", "AI-assisted Development", "Document & Email Processing"] },
   { group: "Programming & Development", color: "#2196F3", items: ["Python", "SQL", "JavaScript", "TypeScript", "HTML", "CSS", "VBA", "Perl", "REST APIs", "Full-stack Web", "Agile / SDLC"] },
   { group: "Data & Analytics", color: "#4CAF50", items: ["Power BI", "DAX", "Data Modelling", "pandas", "ETL Pipelines", "Power Query", "Advanced Excel", "Data Governance"] },
-  { group: "Cloud & Infrastructure", color: "#7E57C2", items: ["AWS (Certified)", "Microsoft Azure (Certified)", "CompTIA Network+", "Cloud Integration"] },
+  { group: "Cloud & Infrastructure", color: "#7E57C2", items: ["AWS Cloud Practitioner", "AWS AI Practitioner", "Azure Security", "Azure AI", "Cloud Security", "CompTIA Network+", "Cloud Integration"] },
   { group: "Databases", color: "#009688", items: ["SQL Server", "MySQL", "PostgreSQL", "Relational & NoSQL Design"] },
   { group: "Platforms & Automation", color: "#E91E63", items: ["Power Platform", "Power Automate", "SharePoint", "Salesforce", "BMC Remedy", "MS Project"] }
 ];
